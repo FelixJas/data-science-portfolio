@@ -9,7 +9,7 @@ Selected projects from my Master's studies, covering reinforcement learning, cau
 | [Causal Inference for Wine Quality](Causal-inference_R/) | Causal DAG construction and effect estimation | R, lavaan, dagitty |
 | [Party Mentions in Common Crawl](BigData/) | Distributed web-archive processing | Scala, Apache Spark (SQL), Hadoop |
 
-Check out [homelab-portfolio](https://github.com/FelixJas/homelab-portfolio) for my DevOps centric portfolio.
+Check out [homelab-portfolio](https://github.com/FelixJas/homelab-portfolio) for my personal DevOps learning project.
 
 ## In progress
 **Master's thesis:**  (expected Jan 2027). Code and report will be added here once completed. 
