@@ -1,0 +1,16 @@
+name: rl-jax
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - matplotlib=3.10.7
+  - pillow
+  - tqdm
+  - six # required by gymnax but not declared as a dependency
+  - ipykernel
+  - pip
+  - pip:
+      - jax==0.8.1
+      - flax==0.12.1
+      - optax==0.2.6
+      - gymnax==0.0.9

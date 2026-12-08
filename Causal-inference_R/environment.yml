@@ -1,0 +1,12 @@
+name: wine-CI
+channels:
+  - microsoft
+  - conda-forge
+  - defaults
+dependencies:
+  - r-rmarkdown
+  - r-dagitty
+  - r-base
+  - pandoc
+  - r-lavaan
+  - r-knitr
