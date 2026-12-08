@@ -4,10 +4,10 @@ Selected projects from my Master's studies, covering reinforcement learning, cau
 
 | Project | Topic | Tools |
 |---|---|---|
-| Master thesis  | Mixed and high-dimensional Bayesian Optimisation (BO) | Python, BOtorch, GPyTorch |
-| [Deep Q-Learning in JAX](RL_jax/) | (Deep) Reinforcement learning for pendulum swing-up | Python, JAX, Flax, Optax, gymnax |
-| [Causal Inference for Wine Quality](Causal-inference_R/) | Causal DAG construction and effect estimation | R, lavaan, dagitty, MASS |
-| [Party Mentions in Common Crawl](BigData/) | Distributed web-archive processing | Scala, Apache Spark, Spark SQL, Hadoop |
+| Master thesis  | Mixed and high-dimensional Bayesian Optimisation (BO) | Python, BOtorch, GPyTorch, Slurm |
+| [Deep Q-Learning in JAX](RL_jax/) | (Deep) Reinforcement learning for pendulum swing-up | Python, JAX, Flax, gymnax |
+| [Causal Inference for Wine Quality](Causal-inference_R/) | Causal DAG construction and effect estimation | R, lavaan, dagitty |
+| [Party Mentions in Common Crawl](BigData/) | Distributed web-archive processing | Scala, Apache Spark (SQL), Hadoop |
 
 ## In progress
 **Master's thesis:**  (expected Jan 2027). Code and report will be added here once completed. 
